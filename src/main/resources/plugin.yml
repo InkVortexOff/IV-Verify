@@ -1,0 +1,20 @@
+name: IV-Verify
+version: 1.0.0
+main: com.inkvortex.ivverify.IVVerifyPlugin
+api-version: '1.20'
+description: Кастомная верификация входа по proof-of-work
+author: InkVortexOff
+authors: [InkVortexOff]
+softdepend: [LuckPerms]
+commands:
+  verify:
+    description: Повторно отправить ссылку или вызвать игрока на проверку
+    usage: "/verify [ник]"
+    aliases: [ivverify]
+permissions:
+  ivverify.bypass:
+    description: Входить без подтверждения
+    default: false
+  ivverify.admin:
+    description: Перезагрузка конфигурации
+    default: op
